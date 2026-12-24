@@ -3,7 +3,7 @@
 # 🎓 Java College Database
 ### OOP-Based Academic Data Management System
 
-A Java console application built as a **team project** that models a college's core academic entities — students, faculty, courses, sections, and enrollments — with full **CRUD operations** backed by a SQLite database.
+A Java console application built as a **team project** by Amina Bilal, Rama Ibseileh, and Amal Hammoud that models a college's core academic entities — students, faculty, courses, sections, and enrollments — with **add, read, and update operations** (plus delete for enrollments) backed by a SQLite database.
 
 ![Java](https://img.shields.io/badge/Java-17+-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
@@ -80,5 +80,5 @@ Java_CollegeDatabase/
 ---
 
 <div align="center">
-  <sub>Built by <a href="https://github.com/aminabk99">Amina Bilal</a> · <a href="https://linkedin.com/in/amina-bilal-926340382">LinkedIn</a></sub>
+  <sub>Built by <a href="https://github.com/aminabk99">Amina Bilal</a>, Rama Ibseileh, and Amal Hammoud · <a href="https://linkedin.com/in/amina-bilal-926340382">LinkedIn</a></sub>
 </div>
